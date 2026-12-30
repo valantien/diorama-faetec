@@ -27,7 +27,7 @@ Este projeto é um **diorama digital**: uma maquete em 3D desenhada pelo navegad
 
 Ao contrário da maquete física, o diorama digital pode **mudar de hora do dia**, **ser girado e aproximado**, **ter pins clicáveis com informação** e **animar pessoas e carros**.
 
-> **Neste projeto:** o *Diorama FAETEC Quintino* reproduz o Campus Quintino da FAETEC: portaria, ETE República com a torre do relógio, pista, CVT, FAETERJ-Rio, ETE de Saúde, DGI, Presidência, CEMEF, lago e a serra ao fundo. A disposição veio de imagens de satélite e de fotos (pasta `refs/fotos/`).
+> **Neste projeto:** o *Diorama FAETEC Quintino* reproduz o Campus Quintino da FAETEC: portaria, ETE República com a torre do relógio, pista, CVT, FAETERJ-Rio, ETE de Saúde, DGI, Presidência, CEMEF, lago e a serra ao fundo. A disposição veio de imagens de satélite e de fotos (pasta `_refs/quintino/`, que não está no GitHub).
 
 ---
 
@@ -56,7 +56,7 @@ No Claude (Anthropic), **Artefato** é o nome de um recurso específico: uma **p
 
 As duas versões **não se sincronizam sozinhas**. Uma alteração feita aqui só chega ao link quando alguém republica.
 
-> **Neste projeto:** o diorama nasceu como artefato do Claude e depois foi salvo aqui como arquivo local. A pasta `bak/rocinha/` guarda uma cópia do diorama *Rocinha*, artefato de terceiros que serviu de inspiração.
+> **Neste projeto:** o diorama nasceu como artefato do Claude e depois foi salvo aqui como arquivo local. A pasta `_bak/rocinha/`, que não está no GitHub, guarda uma cópia do diorama *Rocinha*, artefato de terceiros que serviu de inspiração.
 
 ---
 

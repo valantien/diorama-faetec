@@ -9,7 +9,7 @@ sem conexão o navegador usa uma fonte do sistema.
 Arquivos
 - index.html  -> a página inteira (HTML, CSS e JavaScript num arquivo só)
 - lib/        -> Three.js e complementos (não editar)
-- refs/fotos/ -> fotos e capturas de satélite usadas para montar a maquete
+- _refs/quintino/ -> fotos e capturas de satélite usadas para montar a maquete (não vão para o GitHub)
 
 Onde mexer no index.html
 - BUILDINGS   -> lista de prédios (posição, tamanho, andares, cores)

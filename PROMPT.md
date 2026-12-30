@@ -2,7 +2,7 @@
 
 > Este diorama não saiu de um prompt único: foi construído em várias rodadas de conversa.
 > Abaixo está a consolidação dos pedidos e decisões dessas rodadas num prompt único e reutilizável.
-> As imagens citadas estão na pasta `refs/fotos/`.
+> As imagens citadas estão na pasta `_refs/quintino/`, que fica só no computador do autor e não está no GitHub.
 
 ---
 
@@ -15,14 +15,14 @@ Crie um diorama 3D interativo do **Campus FAETEC Quintino** (Rua Clarimundo de M
 - O visual é **low-poly arredondado**, inspirado em Tiny Glade, com tilt-shift (desfoque nas bordas superior e inferior) e vinheta.
 - **Interface em português (PT-BR).**
 
-### Referências visuais (pasta `refs/fotos/`)
+### Referências visuais (pasta `_refs/quintino/`)
 
 - `Captura de Tela 2026-10-31 às 21.09.01.png`: **vista de satélite com rótulos**. É a planta-base do layout. Converta as posições de pixel da imagem em coordenadas do mundo.
 - `Captura de Tela … 21.09.46.png` e `… 21.11.08.png`: vistas 3D oblíquas, com o relevo e a serra ao fundo.
 - `Captura de Tela … 21.05.22.png`: foto aérea do prédio principal com a torre do relógio.
 - `ete-republica.webp`: torre do relógio da ETE República, vista de frente.
 - `fachada-faetec-1.jpeg.webp`: portaria do campus com azulejos azuis e o letreiro "FAETEC".
-- `satelite-cemef-em-vermelho.png`: localização do CEMEF, contornado em vermelho.
+- `CEMEF.png`: localização do CEMEF, contornado em vermelho.
 
 ### Hierarquia importante
 
