@@ -1,0 +1,16 @@
+# Sistema
+.DS_Store
+
+# Registros locais de sessão
+.claude/logs/
+.claude/settings.local.json
+
+# Cópias antigas e diorama de terceiros (não redistribuir)
+bak/
+
+# Fotos e capturas de satélite de referência (ficam só no computador)
+refs/
+
+# Segredos
+.env
+.env.*
